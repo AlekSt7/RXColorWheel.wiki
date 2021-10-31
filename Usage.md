@@ -63,7 +63,7 @@ You can create different combinations of your RXColorWheel views using XML attri
 
  RXColorWheel colorPicker = findViewById(R.id.your_id_here);
 
- colorPicker.setColorPalette(new int[]{Color.RED, Color.BLUE, Color.CYAN, Color.YELLOW});
+ colorPicker.setColorPalette(new int[]{Color.RED, Color.BLUE, Color.CYAN, Color.YELLOW}); //Discretionary (optional)
 
  colorPicker.setColorChangeListener(new RXColorWheel.ColorChagneListener() {
             @Override
