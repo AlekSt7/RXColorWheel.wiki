@@ -1,4 +1,4 @@
-# Examples of different variations of xml attributes
+# Example of use in XML file
 
 You can create different combinations of your RXColorWheel views using XML attributes, below are some examples of possible layout:
 
