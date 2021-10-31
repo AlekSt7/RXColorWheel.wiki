@@ -1,5 +1,4 @@
-# Attributes and methods.
-## XML Attributes
+# XML Attributes
 This library has many attributes for customizing via XML. Here is a list of XML attrs:
 | Attribute | Data type | Description |
 |----------------|:---------:|----------------|
@@ -34,7 +33,7 @@ This library has many attributes for customizing via XML. Here is a list of XML 
 
 For a simple understanding of the customization attributes, I depicted the structure of the RXColorWheel elements
 
-## Interfaces
+# Interfaces
 
 ```java
   /** Interface definition for a callback which to be invoked when the color changes. */
@@ -72,7 +71,7 @@ For a simple understanding of the customization attributes, I depicted the struc
     }
 ```
 
-## Public methods
+# Public methods
 
 | Method | Definition |
 |----------------|----------------|
