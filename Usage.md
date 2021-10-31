@@ -65,7 +65,7 @@ You can create different combinations of your RXColorWheel views using XML attri
 
  colorPicker.setColorPalette(new int[]{Color.RED, Color.BLUE, Color.CYAN, Color.YELLOW});
 
- alternativePicker.setColorChangeListener(new RXColorWheel.ColorChagneListener() {
+ colorPicker.setColorChangeListener(new RXColorWheel.ColorChagneListener() {
             @Override
             public void onColorChanged(int color) {
                 bg.setColor(color);
