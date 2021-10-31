@@ -1,3 +1,5 @@
+# Attributes and methods.
+## XML Attributes
 This library has many attributes for customizing via XML. Here is a list of XML attrs:
 | Attribute | Data type | Description |
 |----------------|:---------:|----------------|
@@ -27,3 +29,11 @@ This library has many attributes for customizing via XML. Here is a list of XML 
 |isRoundBadge|boolean|Is the badge round|
 |isShadow|boolean|Whether a shadow is used on background|
 |stepperMode|boolean|Is stepper mode used. Stepper mode works only when placemarks are on. Allows the pointer to move only along the placemarks|
+
+## Main structure
+
+For a simple understanding of the customization attributes, I depicted the structure of the RXColorWheel elements
+
+
+
+## Methods
