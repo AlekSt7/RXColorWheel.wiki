@@ -100,18 +100,18 @@ For a simple understanding of the customization attributes, I depicted the struc
 |```void setExColorPointerRadius(float ExColorPointerRadius)```|Sets the <a href="#2">excPointerRad</a>|
 |```void setBackgroundColor(int color)```|Sets the <a href="#4">bgColor</a>|
 |```void setIsBackground(boolean background)```|Sets the <a href="#18">isBackgorund</a>|
-|```void setIsPointerLine(boolean isPointerLine)```|isPointerLine|
-|```void setIsPointerShadow(boolean isPointerShadow)```||
-|```void setIsPlacemarks(boolean isPlacemarks)```||
-|```void setIsPlacemarksRound(boolean isPlacemarksRound)```||
-|```void setPlacemarksCount(int count)```||
-|```void setColorRingRadius(float colorRingRadius)```||
-|```void setColorRingWidth(float colorRingWidth)```||
-|```void setIsColorPointerShadow(boolean isColorPointerShadow)```||
-|```void setPointerRadius(float pointerRadius)```||
-|```void setIsPointerOutline(boolean isPointerOutline)```||
-|```void setStepperMode(boolean stepperMode)```||
-|```int[] getColor_palette()```||
+|```void setIsPointerLine(boolean isPointerLine)```|Sets the <a href="#15">isPointerLine</a>|
+|```void setIsPointerShadow(boolean isPointerShadow)```|Sets the <a href="#17">isPointerShadow</a>|
+|```void setIsPlacemarks(boolean isPlacemarks)```|Sets the <a href="#20">isPlacemarks</a>|
+|```void setIsPlacemarksRound(boolean isPlacemarksRound)```|Sets the <a href="#21">isPlacemarksRound</a>|
+|```void setPlacemarksCount(int count)```|Sets the <a href="#10">placemarksCount</a>|
+|```void setColorRingRadius(float colorRingRadius)```|Sets the <a href="#7">colorRingRad</a>|
+|```void setColorRingThickness(float colorRingThickness)```|Sets the <a href="#8">colorRingThickness</a>|
+|```void setIsColorPointerShadow(boolean isColorPointerShadow)```|Sets the <a href="#23">isColorPointerShadow</a>|
+|```void setPointerRadius(float pointerRadius)```|Sets the <a href="#5">pointerRad</a>|
+|```void setIsPointerOutline(boolean isPointerOutline)```|Sets the <a href="#16">isPointerOutline</a>|
+|```void setStepperMode(boolean stepperMode)```|Sets the <a href="#27">stepperMode</a>|
+|```int[] getColor_palette()```|Returns the color palette used by color ring|
 |```boolean getIsColorPointer()```|Returns the <a href="#22">isColorPointer</a>|
 |```boolean getIsColorPointerCustomColor()```|Returns the <a href="#14">isColorPointerCustomColor</a>|
 |```int getColorPointerCustomColor()```|Returns the <a href="#11">colorPointerCustomColor</a>|
@@ -121,19 +121,19 @@ For a simple understanding of the customization attributes, I depicted the struc
 |```boolean getIsBadge()```|Returns the <a href="#24">isBadge</a>|
 |```boolean getIsRoundBadge()```|Returns the <a href="#25">isRoundBadge</a>|
 |```float getBadgeSize()```|Returns the <a href="#6">badgeSize</a>|
-|```Bitmap getImageBitmap()```||
+|```Bitmap getImageBitmap()```|Returns the bitmap of the image used by the badge|
 |```boolean getIsExColorPointer()```|Returns the <a href="#19">isExColorPointer</a>|
 |```float getExColoPointerRadius()```|Returns the <a href="#2">excPointerRad</a>|
 |```int getBackgroundColor()```|Returns the <a href="#4">bgColor</a>|
 |```boolean getIsBackground()```|Returns the <a href="#18">isBackgorund</a>|
-|```boolean getIsPointerLine()```||
-|```boolean getIsPointerShadow()```||
-|```boolean getIsPlacemarks()```||
-|```boolean getIsPlacemarksRound()```||
-|```int getPlacemarksCount()```||
-|```float getColorRingRadius()```||
-|```float getColorRingWidth()```||
-|```boolean getIsColorPointerShadow()```||
-|```float getPointerRadius()```||
-|```boolean getIsPointerOutline()```||
-|```boolean getStepperMode()```||
+|```boolean getIsPointerLine()```|Returns the <a href="#15">isPointerLine</a>|
+|```boolean getIsPointerShadow()```|Returns the <a href="#17">isPointerShadow</a>|
+|```boolean getIsPlacemarks()```|Returns the <a href="#20">isPlacemarks</a>|
+|```boolean getIsPlacemarksRound()```|Returns the <a href="#21">isPlacemarksRound</a>|
+|```int getPlacemarksCount()```|Returns the <a href="#10">placemarksCount</a>|
+|```float getColorRingRadius()```|Returns the <a href="#7">colorRingRad</a>|
+|```float getColorRingThickness()```|Returns the <a href="#8">colorRingThickness</a>|
+|```boolean getIsColorPointerShadow()```|Returns the <a href="#23">isColorPointerShadow</a>|
+|```float getPointerRadius()```|Returns the <a href="#5">pointerRad</a>|
+|```boolean getIsPointerOutline()```|Returns the <a href="#16">isPointerOutline</a>|
+|```boolean getStepperMode()```|Returns the <a href="#27">stepperMode</a>|
