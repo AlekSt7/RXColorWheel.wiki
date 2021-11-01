@@ -15,19 +15,20 @@ This library has many attributes for customizing via XML. Here is a list of XML 
 |colorPointerCustomColor|color|<a name="11">User color of color pointer</a>|
 |pointerCustomColor|color|<a name="12">User color of pointer</a>|
 |isPointerCustomColor|boolean|<a name="13">Whether a custom color is used in the pointer</a>|
-|isPointerLine|boolean|<a name="14">Hides or shows the pointer line on view</a>|
-|isPointerOutline|boolean|<a name="15">Hides or shows the outline on pointer</a>|
-|isPointerShadow|boolean|<a name="16">Hides or shows the shadow on pointer</a>|
-|isBackground|boolean|<a name="17">Hides or shows the background on view</a>|
-|isExColorPointer|boolean|<a name="18">Hides or shows the external color pointer on view</a>|
-|isPlacemarks|boolean|<a name="19">Hides or shows the placemarks on view</a>|
-|isPlacemarksRound|boolean|<a name="20">Will a circle be drawn around the placemarks</a>|
-|isColorPointer|boolean|<a name="21">Hides or shows the color pointer on view</a>|
-|isColorPointerShadow|boolean|<a name="22">Hides or shows a shadow on color pointer</a>|
-|isBadge|boolean|<a name="23">Hides or shows the badge on color pointer</a>|
-|isRoundBadge|boolean|<a name="24">Makes the badge round</a>|
-|isShadow|boolean|<a name="25">Hides or shows the shadow on background</a>|
-|stepperMode|boolean|<a name="26">Is stepper mode used. Stepper mode works only when placemarks are on. Allows the pointer to move only along the placemarks</a>|
+|isColorPointerCustomColor|boolean|<a name="14">Whether a custom color is used in the color pointer</a>|
+|isPointerLine|boolean|<a name="15">Hides or shows the pointer line on view</a>|
+|isPointerOutline|boolean|<a name="16">Hides or shows the outline on pointer</a>|
+|isPointerShadow|boolean|<a name="17">Hides or shows the shadow on pointer</a>|
+|isBackground|boolean|<a name="18">Hides or shows the background on view</a>|
+|isExColorPointer|boolean|<a name="19">Hides or shows the external color pointer on view</a>|
+|isPlacemarks|boolean|<a name="20">Hides or shows the placemarks on view</a>|
+|isPlacemarksRound|boolean|<a name="21">Will a circle be drawn around the placemarks</a>|
+|isColorPointer|boolean|<a name="22">Hides or shows the color pointer on view</a>|
+|isColorPointerShadow|boolean|<a name="23">Hides or shows a shadow on color pointer</a>|
+|isBadge|boolean|<a name="24">Hides or shows the badge on color pointer</a>|
+|isRoundBadge|boolean|<a name="25">Makes the badge round</a>|
+|isShadow|boolean|<a name="26">Hides or shows the shadow on background</a>|
+|stepperMode|boolean|<a name="27">Is stepper mode used. Stepper mode works only when placemarks are on. Allows the pointer to move only along the placemarks</a>|
 
 ## Main structure
 
@@ -80,17 +81,17 @@ For a simple understanding of the customization attributes, I depicted the struc
 |```void setColorChangeListener(@NonNull ColorChagneListener listener)```|A callback method that takes an implementation of the `ColorChangeListener` interface|
 |```void setStepperListener(@NonNull StepperListener listener)```|A callback method that takes an implementation of the `StepperListener` interface|
 |```void setColorPalette(int colors[])```|Sets the color palette on color ring|
-|```void setIsColorPointer(boolean isColorPointer)```|Analogue of XML attribute isColorPointer|
-|```void setColorPointerCustomColor(int color)```|Analogue of XML attribute colorPointerCustomColor|
-|```void setColorPointerCustomColor(String color)```||
-|```void setIsColorPointerCustomColor(boolean isColorPointerCustomColor)```||
-|```void setPointerCustomColor(int color)```||
-|```void setPointerCustomColor(String color)```||
-|```void setIsPointerCustomColor(boolean isPointerCustomColor)```||
+|```void setIsColorPointer(boolean isColorPointer)```|Sets the <a href="#22">isColorPointer</a>|
+|```void setColorPointerCustomColor(int color)```|Sets the <a href="#11">colorPointerCustomColor</a>|
+|```void setColorPointerCustomColor(String color)```|Sets the <a href="#11">colorPointerCustomColor</a>|
+|```void setIsColorPointerCustomColor(boolean isColorPointerCustomColor)```|Sets default color of color pointer, if the passed value is true, sets the value of an attribute <a href="#14">isColorPointerCustomColor</a>|
+|```void setPointerCustomColor(int color)```|Sets the <a href="#12">pointerCustomColor</a>|
+|```void setPointerCustomColor(String color)```|Sets the <a href="#12">pointerCustomColor</a>|
+|```void setIsPointerCustomColor(boolean isPointerCustomColor)```|Sets default color of pointer, if the passed value is true, sets the value of an attribute <a href="#13">isPointerCustomColor</a>|
 |```void setColorPointerRadius(float colorPointerRadius)```||
 |```void setIsBadge(boolean isBadge)```||
 |```void setIsRoundBadge(boolean isRoundBadge)```||
-|```void setBadgeSize(float badge_size)```|<a href="#6">badgeSize</a>|
+|```void setBadgeSize(float badge_size)```|Sets the <a href="#6">badgeSize</a>|
 |```void setImageBitmap(Bitmap bitmap)```||
 |```void setImageById(Context context, int drawableId)```||
 |```void setIsExColorPointer(boolean isExColor)```||
@@ -109,15 +110,15 @@ For a simple understanding of the customization attributes, I depicted the struc
 |```void setIsPointerOutline(boolean isPointerOutline)```||
 |```void setStepperMode(boolean stepperMode)```||
 |```int[] getColor_palette()```||
-|```boolean getIsColorPointer()```||
-|```boolean getIsColorPointerCustomColor()```||
-|```int getColorPointerCustomColor()```||
-|```boolean getIsPointerCustomColor()```||
-|```int getPointerCustomColor()```||
+|```boolean getIsColorPointer()```|Returns the <a href="#22">isColorPointer</a>|
+|```boolean getIsColorPointerCustomColor()```|Returns the <a href="#14">isColorPointerCustomColor</a>|
+|```int getColorPointerCustomColor()```|Returns the <a href="#11">colorPointerCustomColor</a>|
+|```boolean getIsPointerCustomColor()```|Returns <a href="#13">isPointerCustomColor</a>|
+|```int getPointerCustomColor()```|Returns the <a href="#12">pointerCustomColor</a>|
 |```float getColorPointerRadius()```||
 |```boolean getIsBadge()```||
 |```boolean getIsRoundBadge()```||
-|```float getBadgeSize()```||
+|```float getBadgeSize()```|Returns the <a href="#6">badgeSize</a>|
 |```Bitmap getImageBitmap()```||
 |```boolean getIsExColorPointer()```||
 |```float getExColoPointerRadius()```||
