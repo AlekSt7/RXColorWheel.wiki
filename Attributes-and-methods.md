@@ -88,7 +88,7 @@ For a simple understanding of the customization attributes, I depicted the struc
 |```void setPointerCustomColor(int color)```|Sets the <a href="#12">pointerCustomColor</a>|
 |```void setPointerCustomColor(String color)```|Sets the <a href="#12">pointerCustomColor</a>|
 |```void setIsPointerCustomColor(boolean isPointerCustomColor)```|Sets default color of pointer, if the passed value is true, sets the value of an attribute <a href="#13">isPointerCustomColor</a>|
-|```void setColorPointerRadius(float colorPointerRadius)```||
+|```void setColorPointerRadius(float colorPointerRadius)```|Sets the <a href="#1">colorPointerRad</a>|
 |```void setIsBadge(boolean isBadge)```||
 |```void setIsRoundBadge(boolean isRoundBadge)```||
 |```void setBadgeSize(float badge_size)```|Sets the <a href="#6">badgeSize</a>|
