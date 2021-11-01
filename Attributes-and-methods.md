@@ -29,6 +29,8 @@ This library has many attributes for customizing via XML. Here is a list of XML 
 |isRoundBadge|boolean|<a name="25">Makes the badge round</a>|
 |isShadow|boolean|<a name="26">Hides or shows the shadow on background</a>|
 |stepperMode|boolean|<a name="27">Is stepper mode used. Stepper mode works only when placemarks are on. Allows the pointer to move only along the placemarks</a>|
+|badge|reference|<a name="28">Path to the image used by the badge</a>|
+
 
 ## Main structure
 
@@ -89,12 +91,12 @@ For a simple understanding of the customization attributes, I depicted the struc
 |```void setPointerCustomColor(String color)```|Sets the <a href="#12">pointerCustomColor</a>|
 |```void setIsPointerCustomColor(boolean isPointerCustomColor)```|Sets default color of pointer, if the passed value is true, sets the value of an attribute <a href="#13">isPointerCustomColor</a>|
 |```void setColorPointerRadius(float colorPointerRadius)```|Sets the <a href="#1">colorPointerRad</a>|
-|```void setIsBadge(boolean isBadge)```||
-|```void setIsRoundBadge(boolean isRoundBadge)```||
+|```void setIsBadge(boolean isBadge)```|Sets the <a href="#24">isBadge</a>|
+|```void setIsRoundBadge(boolean isRoundBadge)```|Sets the <a href="#25">isRoundBadge</a>|
 |```void setBadgeSize(float badge_size)```|Sets the <a href="#6">badgeSize</a>|
-|```void setImageBitmap(Bitmap bitmap)```||
-|```void setImageById(Context context, int drawableId)```||
-|```void setIsExColorPointer(boolean isExColor)```||
+|```void setImageBitmap(Bitmap bitmap)```|Sets the bitmap of image use by <a href="#28">badge</a>|
+|```void setImageById(Context context, int drawableId)```|Sets the image by drawable id use by <a href="#28">badge</a>|
+|```void setIsExColorPointer(boolean isExColorPointer)```|Sets the <a href="#19">isExColorPointer</a>|
 |```void setExColoPointerRadius(float ExColorPointerRadius)```||
 |```void setBackgroundColor(int color)```||
 |```void setIsBackground(boolean background)```||
@@ -115,12 +117,12 @@ For a simple understanding of the customization attributes, I depicted the struc
 |```int getColorPointerCustomColor()```|Returns the <a href="#11">colorPointerCustomColor</a>|
 |```boolean getIsPointerCustomColor()```|Returns <a href="#13">isPointerCustomColor</a>|
 |```int getPointerCustomColor()```|Returns the <a href="#12">pointerCustomColor</a>|
-|```float getColorPointerRadius()```||
-|```boolean getIsBadge()```||
-|```boolean getIsRoundBadge()```||
+|```float getColorPointerRadius()```|Returns the <a href="#1">colorPointerRad</a>|
+|```boolean getIsBadge()```|Returns the <a href="#24">isBadge</a>|
+|```boolean getIsRoundBadge()```|Returns the <a href="#25">isRoundBadge</a>|
 |```float getBadgeSize()```|Returns the <a href="#6">badgeSize</a>|
 |```Bitmap getImageBitmap()```||
-|```boolean getIsExColorPointer()```||
+|```boolean getIsExColorPointer()```|Returns the <a href="#19">isExColorPointer</a>|
 |```float getExColoPointerRadius()```||
 |```int getBackgroundColor()```||
 |```boolean setIsBackground()```||
@@ -133,5 +135,5 @@ For a simple understanding of the customization attributes, I depicted the struc
 |```float getColorRingWidth()```||
 |```boolean getIsColorPointerShadow()```||
 |```float getPointerRadius()```||
-|```boolean getPointerOutline()```||
+|```boolean getIsPointerOutline()```||
 |```boolean getStepperMode()```||
