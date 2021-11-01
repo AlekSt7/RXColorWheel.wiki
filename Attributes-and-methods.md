@@ -97,10 +97,10 @@ For a simple understanding of the customization attributes, I depicted the struc
 |```void setImageBitmap(Bitmap bitmap)```|Sets the bitmap of image use by <a href="#28">badge</a>|
 |```void setImageById(Context context, int drawableId)```|Sets the image by drawable id use by <a href="#28">badge</a>|
 |```void setIsExColorPointer(boolean isExColorPointer)```|Sets the <a href="#19">isExColorPointer</a>|
-|```void setExColoPointerRadius(float ExColorPointerRadius)```||
-|```void setBackgroundColor(int color)```||
-|```void setIsBackground(boolean background)```||
-|```void setIsPointerLine(boolean isPointerLine)```||
+|```void setExColorPointerRadius(float ExColorPointerRadius)```|Sets the <a href="#2">excPointerRad</a>|
+|```void setBackgroundColor(int color)```|Sets the <a href="#4">bgColor</a>|
+|```void setIsBackground(boolean background)```|Sets the <a href="#18">isBackgorund</a>|
+|```void setIsPointerLine(boolean isPointerLine)```|isPointerLine|
 |```void setIsPointerShadow(boolean isPointerShadow)```||
 |```void setIsPlacemarks(boolean isPlacemarks)```||
 |```void setIsPlacemarksRound(boolean isPlacemarksRound)```||
@@ -123,9 +123,9 @@ For a simple understanding of the customization attributes, I depicted the struc
 |```float getBadgeSize()```|Returns the <a href="#6">badgeSize</a>|
 |```Bitmap getImageBitmap()```||
 |```boolean getIsExColorPointer()```|Returns the <a href="#19">isExColorPointer</a>|
-|```float getExColoPointerRadius()```||
-|```int getBackgroundColor()```||
-|```boolean setIsBackground()```||
+|```float getExColoPointerRadius()```|Returns the <a href="#2">excPointerRad</a>|
+|```int getBackgroundColor()```|Returns the <a href="#4">bgColor</a>|
+|```boolean getIsBackground()```|Returns the <a href="#18">isBackgorund</a>|
 |```boolean getIsPointerLine()```||
 |```boolean getIsPointerShadow()```||
 |```boolean getIsPlacemarks()```||
