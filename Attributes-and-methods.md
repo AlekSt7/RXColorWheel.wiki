@@ -76,17 +76,17 @@ For a simple understanding of the customization attributes, I depicted the struc
 | Method | Definition |
 |----------------|----------------|
 |```boolean setColor(int color)```|Sets color on color wheel. Returns true if the passed color is in the color gamut of the color ring.|
-|```void setButtonTouchListener(@NonNull ButtonTouchListener listener)```||
-|```void setColorChangeListener(@NonNull ColorChagneListener listener)```||
-|```void setStepperListener(@NonNull StepperListener listener)```||
-|```void setColorPalette(int colors[])```||
-|```void setColorPointer(boolean isColorPointer)```||
-|```void setColorPointerCustomColor(int color)```||
+|```void setButtonTouchListener(@NonNull ButtonTouchListener listener)```|A callback method that takes an implementation of the `ButtonTouchListener` interface|
+|```void setColorChangeListener(@NonNull ColorChagneListener listener)```|A callback method that takes an implementation of the `ColorChangeListener` interface|
+|```void setStepperListener(@NonNull StepperListener listener)```|A callback method that takes an implementation of the `StepperListener` interface|
+|```void setColorPalette(int colors[])```|Sets the color palette on color ring|
+|```void setIsColorPointer(boolean isColorPointer)```|Analogue of XML attribute isColorPointer|
+|```void setColorPointerCustomColor(int color)```|Analogue of XML attribute colorPointerCustomColor|
 |```void setColorPointerCustomColor(String color)```||
-|```void setColorPointerCustomColor(boolean isColorPointerCustomColor)```||
+|```void setIsColorPointerCustomColor(boolean isColorPointerCustomColor)```||
 |```void setPointerCustomColor(int color)```||
 |```void setPointerCustomColor(String color)```||
-|```void setPointerCustomColor(boolean isPointerCustomColor)```||
+|```void setIsPointerCustomColor(boolean isPointerCustomColor)```||
 |```void setColorPointerRadius(float colorPointerRadius)```||
 |```void setIsBadge(boolean isBadge)```||
 |```void setIsRoundBadge(boolean isRoundBadge)```||
@@ -96,17 +96,17 @@ For a simple understanding of the customization attributes, I depicted the struc
 |```void setIsExColorPointer(boolean isExColor)```||
 |```void setExColoPointerRadius(float ExColorPointerRadius)```||
 |```void setBackgroundColor(int color)```||
-|```void setBackground(boolean background)```||
-|```void setPointerLine(boolean isPointerLine)```||
-|```void setPointerShadow(boolean pointerShadow)```||
+|```void setIsBackground(boolean background)```||
+|```void setIsPointerLine(boolean isPointerLine)```||
+|```void setIsPointerShadow(boolean isPointerShadow)```||
 |```void setIsPlacemarks(boolean isPlacemarks)```||
 |```void setIsPlacemarksRound(boolean isPlacemarksRound)```||
 |```void setPlacemarksCount(int count)```||
 |```void setColorRingRadius(float colorRingRadius)```||
 |```void setColorRingWidth(float colorRingWidth)```||
-|```void setColorPointerShadow(boolean colorPointerShadow)```||
+|```void setIsColorPointerShadow(boolean isColorPointerShadow)```||
 |```void setPointerRadius(float pointerRadius)```||
-|```void setPointerOutline(boolean pointerOutline)```||
+|```void setIsPointerOutline(boolean isPointerOutline)```||
 |```void setStepperMode(boolean stepperMode)```||
 |```int[] getColor_palette()```||
 |```boolean getIsColorPointer()```||
