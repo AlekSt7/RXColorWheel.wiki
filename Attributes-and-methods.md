@@ -15,18 +15,18 @@ This library has many attributes for customizing via XML. Here is a list of XML 
 |colorPointerCustomColor|color|User color of color pointer|
 |pointerCustomColor|color|User color of pointer|
 |isPointerCustomColor|boolean|Whether a custom color is used in the pointer|
-|isPointerLine|boolean|Whether a pointer line is used in view|
-|isPointerOutline|boolean|Whether an outline is used on pointer|
-|isPointerShadow|boolean|Whether a shadow is used on pointer|
-|isBackground|boolean|Whether a background is used in view|
-|isExColorPointer|boolean|Whether an external color pointer is used in view|
-|isPlacemarks|boolean|Whether a placemarks is used in view|
+|isPointerLine|boolean|Hides or shows the pointer line on view|
+|isPointerOutline|boolean|Hides or shows the outline on pointer|
+|isPointerShadow|boolean|Hides or shows the shadow on pointer|
+|isBackground|boolean|Hides or shows the background on view|
+|isExColorPointer|boolean|Hides or shows the external color pointer on view|
+|isPlacemarks|boolean|Hides or shows the placemarks on view|
 |isPlacemarksRound|boolean|Will a circle be drawn around the placemarks|
-|isColorPointer|boolean|Whether a color pointer is used in view|
-|isColorPointerShadow|boolean|Whether a shadow is used on color pointer|
-|isBadge|boolean|Whether a badge is used in view|
-|isRoundBadge|boolean|Is the badge round|
-|isShadow|boolean|Whether a shadow is used on background|
+|isColorPointer|boolean|Hides or shows the color pointer on view|
+|isColorPointerShadow|boolean|Hides or shows a shadow on color pointer|
+|isBadge|boolean|Hides or shows the badge on color pointer|
+|isRoundBadge|boolean|Makes the badge round|
+|isShadow|boolean|Hides or shows the shadow on background|
 |stepperMode|boolean|Is stepper mode used. Stepper mode works only when placemarks are on. Allows the pointer to move only along the placemarks|
 
 ## Main structure
