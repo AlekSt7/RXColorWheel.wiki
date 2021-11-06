@@ -68,13 +68,11 @@ You can create different combinations of your RXColorWheel views using XML attri
  colorPicker.setColorChangeListener(new RXColorWheel.ColorChagneListener() {
             @Override
             public void onColorChanged(int color) {
-                bg.setColor(color);
                 color_text.setText(String.format("#%06X", (0xFFFFFF & color)));
             }
 
             @Override
             public void firstDraw(int color) {
-                bg.setColor(color);
                 color_text.setText(String.format("#%06X", (0xFFFFFF & color)));
             }
         });
