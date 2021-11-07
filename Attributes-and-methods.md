@@ -36,6 +36,8 @@ This library has many attributes for customizing via XML. Here is a list of XML 
 
 For a simple understanding of the customization attributes, I depicted the structure of the RXColorWheel elements
 
+![color wheel promo en](https://user-images.githubusercontent.com/56515163/140645199-7042cd93-1db0-4c31-96ec-c1f8fda1ff30.png)
+
 # Interfaces
 
 ```java
